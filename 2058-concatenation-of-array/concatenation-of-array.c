@@ -1,15 +1,10 @@
-#include <stdlib.h>
-
 /**
  * Note: The returned array must be malloced, assume caller calls free().
  */
 int* getConcatenation(int* nums, int numsSize, int* returnSize) {
-    int totalSize = 2 * numsSize;
-    *returnSize = totalSize;
-
-    int* ans = (int*)malloc((size_t)totalSize * sizeof(int));
+    *returnSize = 2 * numsSize;
+    int* ans = (int*)malloc((*returnSize) * sizeof(int));
     if (ans == NULL) {
-        *returnSize = 0;
         return NULL;
     }
 
